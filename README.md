@@ -1,0 +1,2 @@
+Este repositório apresenta o desenvolvimento de um sistema de Perguntas e Respostas (QA) extrativo para o idioma português, aplicado a um corpus de aproximadamente 40.000 palavras composto por artigos da Wikipédia em português
+sobre Inteligência Artificial e Ciência de Dados. O sistema utiliza o modelo BERTimbau, na variante ajustada para QA denominada ‘pierreguillou/bert-base - cased - squad-v 1.1 portuguese`, disponível na plataforma HuggingFace.
